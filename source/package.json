@@ -1,0 +1,14 @@
+{
+  "name": "neta-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild main.js --bundle --format=esm --minify --target=es2020 --outfile=../app.js && cp index.html ../index.html"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.10.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.0"
+  }
+}
